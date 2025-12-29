@@ -1,0 +1,26 @@
+body {
+/* background: linear-gradient(to right, #b31217, #000000); */
+   background: linear-gradient(to right, #000000, #c31432); 
+}
+
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:#fff;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: cursive;
+    padding-top: 350px;
+    transform: translateY(50px);
+    opacity: 0;
+    animation: bottomToTop 1s ease-out forwards;
+}
+
+@keyframes bottomToTop {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
