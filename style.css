@@ -1,26 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
 body {
-/* background: linear-gradient(to right, #b31217, #000000); */
-   background: linear-gradient(to right, #000000, #c31432); 
-}
-
-
-.heading {
+    margin: 40px;
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: center;
-    color:#fff;
-    font-size: 30px;
-    font-weight: 600;
-    font-family: cursive;
-    padding-top: 350px;
-    transform: translateY(50px);
-    opacity: 0;
-    animation: bottomToTop 1s ease-out forwards;
+    align-items: center;
+    background: #000;
+    font-family: "Space Grotesk", sans-serif;
 }
 
-@keyframes bottomToTop {
-    to {
-        transform: translateY(0);
-        opacity: 1;
-    }
+.generate {
+    width: 550px;
+    padding: 0px 60px 30px 30px;
+    background: #000000;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+    text-align: center;
+    transition: transform 1.5s ease-in-out, box-shadow 1.5s ease-in-out;
+}
+
+.generate:hover {
+    box-shadow: 0 6px 15px #1de9b6;
+    transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.generate h1 {
+    color: #ffffffff;
+    font-size: 45px;
+    font-weight: 900;
+    text-shadow: 3px 3px 8px #1de9b6;
+    text-align: center;
+}
+
+.generate input {
+    background-color: #000000;
+    color: #ffffffff;
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 8px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 15px;
+    outline: none;
+    font-family: "Space Grotesk", sans-serif;
+
+}
+
+.generate input:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+}
+
+.generate label {
+    color: #ffffffff;
+    font-size: 18px;
+    text-shadow: 2px 2px 8px #1de9b6;
+    font-family: "Space Grotesk", sans-serif;
+
+}
+
+.generate button {
+    margin-top: 15px;
+    width: 106%;
+    padding: 12px 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: linear-gradient(13deg, #1de9b6, #6a11cb);
+
+}
+
+.generate button:hover {
+    transform: translateY(-3px);
+    box-shadow: 5px 5px 10px rgba(2, 111, 255, 0.3);
+    background: linear-gradient(13deg, #6a11cb, #1de9b6);
+}
+
+#result {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 101%;
+    color: #fff;
+    padding: 10px 12px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 350px;
+    text-shadow: 1px 1px 8px #1de9b6;
+
 }

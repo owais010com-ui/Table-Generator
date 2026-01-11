@@ -1,18 +1,21 @@
 
 
-let tableNumber = prompt("Enter a table number");
-let tableLength = prompt("Enter a length of table");
+function getNumber() {
+    let tableNumber = document.getElementById("enterNumber").value;
+    let tableLength = document.getElementById("tableLength").value;
 
-if (tableNumber == "" || tableLength == "") {
-    alert("Please enter a value");
-} else {
     let result = "";
 
-    for (let i = 1; i <= tableLength; i++) {
-        result = result + tableNumber + " x " + i + " = " + (i * tableNumber) + "\n";
+    if (tableNumber == "" || tableLength == "") {
+        document.getElementById("result").innerHTML = "Please enter both values!";
+        return;
     }
 
-    alert(result);
+    for (let i = 1; i <= tableLength; i++) {
+        result += `${tableNumber} x ${i} = ${i * tableNumber} <br>`;
+    }
+
+    document.getElementById("result").innerHTML = result;
 }
 
 

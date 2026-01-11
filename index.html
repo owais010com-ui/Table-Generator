@@ -9,10 +9,23 @@
 </head>
 
 <body>
-    <div class="heading">
-        <h1>Thank you for visiting my page!</h1>
+    <div class="generate">
+        <h1>Table Generator</h1>
+        <label for="enterNumber">
+            Table Number
+            <input id="enterNumber" type="number" placeholder="Please enter a number">
+        </label>
+        <br>
+        <br>
+        <label for="tableLength">
+            Table Length
+            <input type="number" id="tableLength" placeholder="Enter the length of the table">
+        </label>
+        <br>
+        <br>
+        <button onclick="getNumber()">Generate</button>
+        <div id="result"></div>
     </div>
-
     <script src="script.js"></script>
 </body>
 
